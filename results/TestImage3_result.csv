@@ -1,0 +1,33 @@
+id,name,zone,status,score,outline_coverage,edge_z,texture_ratio,residual_offset_px,reason
+1,side_cover,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+2,box,large surface,PRESENT,0.999,0.969,17.65,,"[0, -2]","outline edge-backed 97% of its length, z=17.6, texture x0.0"
+3,slanted_plate,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+4,small_washer_2,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+5,small_washer_1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+6,large_washer_5,bottom-left,PRESENT,0.999,0.968,13.92,2.9,"[-4, 8]","outline edge-backed 97% of its length, z=13.9, texture x2.9"
+7,large_washer_4,top-left,PRESENT,0.981,0.889,14.29,2.47,"[-14, -6]","outline edge-backed 89% of its length, z=14.3, texture x2.5"
+8,large_washer_3,bottom-right,PRESENT,1.0,0.98,15.41,3.78,"[18, 2]","outline edge-backed 98% of its length, z=15.4, texture x3.8"
+9,large_washer_2,middle-center,PRESENT,1.0,0.989,18.1,5.45,"[0, 2]","outline edge-backed 99% of its length, z=18.1, texture x5.5"
+10,large_washer_1,top-right,PRESENT,0.996,0.967,16.37,2.44,"[8, -8]","outline edge-backed 97% of its length, z=16.4, texture x2.4"
+11,M10_nuts_5,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+12,M10_nuts_4,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+13,M10_nuts_3,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+14,M10_nuts_2,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+15,M10_nuts_1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+16,M8_nuts_3,inner wall,PRESENT,0.884,0.862,5.37,1.41,"[6, -20]","outline edge-backed 86% of its length, z=5.4, texture x1.4"
+17,M8_nuts_6,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+18,M8_nuts_5,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+19,M8_nuts_4,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+20,M8_nuts_1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+21,M8_nuts_2,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,bottom-right,PRESENT,0.964,0.974,6.28,4.24,"[16, 2]","outline edge-backed 97% of its length, z=6.3, texture x4.2"
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,middle-center,PRESENT,0.989,0.955,7.52,8.7,"[-2, -6]","outline edge-backed 95% of its length, z=7.5, texture x8.7"
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,top-right,PRESENT,0.995,0.951,8.35,2.93,"[14, 0]","outline edge-backed 95% of its length, z=8.3, texture x2.9"
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,top-left,ABSENT,0.161,0.749,5.56,3.04,"[-14, 14]","CAD outline only 75% edge-backed (need >=~79%), z=5.6, texture x3.04 -> outline coverage fails"
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,bottom-left,PRESENT,0.988,0.943,7.37,3.51,"[-4, 4]","outline edge-backed 94% of its length, z=7.4, texture x3.5"
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,left edge,PRESENT,0.951,0.985,5.96,3.54,"[-2, 4]","outline edge-backed 98% of its length, z=6.0, texture x3.5"
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,inner wall,PRESENT,0.689,0.908,3.8,2.55,"[-4, -10]","outline edge-backed 91% of its length, z=3.8, texture x2.5 (low margin - check manually)"

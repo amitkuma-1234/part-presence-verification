@@ -1,0 +1,33 @@
+id,name,zone,status,score,outline_coverage,edge_z,texture_ratio,residual_offset_px,reason
+1,Side cover 2,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+2,Side cover-1,large surface,PRESENT,0.973,0.953,6.58,,"[-6, -2]","outline edge-backed 95% of its length, z=6.6, texture x0.0"
+3,Large_washer-2,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+4,Large_washer-3,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+5,Large_washer-4,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+6,Large_washer-5,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+7,Large_washer-1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+8,Small_Washer_2,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+9,Small_Washer_1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+10,Nuts_M10_5,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+11,Nuts_M10_4,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+12,Nuts_M10_3,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+13,Nuts_M10_2,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+14,Nuts_M10_1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+15,Bolts_M10_5,left edge,PRESENT,0.996,0.997,8.5,3.2,"[16, -4]","outline edge-backed 100% of its length, z=8.5, texture x3.2"
+16,Bolts_M10_4,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+17,Bolts_M10_3,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+18,Bolts_M10_2,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+19,Bolts_M10_1,inner wall,PRESENT,0.976,0.883,7.43,2.89,"[-4, -6]","outline edge-backed 88% of its length, z=7.4, texture x2.9"
+20,Nuts_M8_6,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+21,Nuts_M8_5,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+22,Nuts_M8_4,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+23,Nuts_M8_3,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+24,Nuts_M8_2,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+25,Nuts_M8_1,-,NOT_VERIFIABLE,,,,,,only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view
+26,Bolts_M8_6,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+27,Bolts_M8_5,-,NOT_VERIFIABLE,,,,,,0 pixels in the CAD mask - not rendered from this camera view (hidden)
+28,Bolts_M8_4,bottom-left,PRESENT,1.0,0.998,12.81,5.02,"[6, 0]","outline edge-backed 100% of its length, z=12.8, texture x5.0"
+29,Bolts_M8_3,bottom-right,PRESENT,1.0,0.996,13.64,3.96,"[-4, -2]","outline edge-backed 100% of its length, z=13.6, texture x4.0"
+30,Bolts_M8_2,top-left,ABSENT,0.003,0.648,5.42,4.84,"[10, -18]","CAD outline only 65% edge-backed (need >=~79%), z=5.4, texture x4.84 -> outline coverage fails"
+31,Bolts_M8_1,top-right,ABSENT,0.063,0.723,5.28,4.47,"[20, -2]","CAD outline only 72% edge-backed (need >=~79%), z=5.3, texture x4.47 -> outline coverage fails"
+32,Box,large surface,PRESENT,0.952,0.924,5.99,,"[-6, -2]","outline edge-backed 92% of its length, z=6.0, texture x0.0"

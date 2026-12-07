@@ -1,0 +1,26 @@
+import matplotlib; matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+fig, ax = plt.subplots(figsize=(15, 8.2)); ax.set_xlim(0, 15); ax.set_ylim(0, 8.2); ax.axis("off")
+def box(x, y, w, h, title, body, fc):
+    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.04,rounding_size=0.12", fc=fc, ec="#33475b", lw=1.4))
+    ax.text(x + w/2, y + h - 0.28, title, ha="center", va="top", fontsize=10.5, fontweight="bold", color="#14212b")
+    ax.text(x + w/2, y + h - 0.7, body, ha="center", va="top", fontsize=8.4, color="#2a3a48", linespacing=1.35)
+def arr(x0, y0, x1, y1):
+    ax.add_patch(FancyArrowPatch((x0, y0), (x1, y1), arrowstyle="-|>", mutation_scale=14, lw=1.5, color="#33475b"))
+ax.text(7.5, 7.95, "Problem 2: position & dimension verification against CAD", ha="center", fontsize=14, fontweight="bold", color="#14212b")
+box(0.2, 5.3, 2.5, 2.1, "1. Capture", "1-3 calibrated views\n(optional depth / stereo)\nknown scale marker\nor box width", "#e3edf5")
+box(3.2, 5.3, 2.7, 2.1, "2. Pose estimation", "6-DoF CAD->camera pose\nkeypoints (bolt centres)+PnP,\nthen render-and-compare\nrefinement (silhouette +\nedge chamfer)", "#e3edf5")
+box(6.4, 5.3, 2.6, 2.1, "3. Expected render", "CAD rendered at the pose:\nper-part ID masks, depth,\nnormals -> expected outline,\nellipse, centroid per part", "#e3edf5")
+box(9.5, 5.3, 2.6, 2.1, "4. Real segmentation", "per-part masks in the photo\nSAM-class model prompted by\nthe expected render, refined\nby oriented-edge snapping\n(Problem 1 evidence)", "#e3edf5")
+box(12.4, 5.3, 2.4, 2.1, "Problem 1 (built)", "presence gate:\nonly parts confirmed\npresent go on to the\ngeometric checks", "#dff1e7")
+box(0.2, 2.3, 3.6, 2.2, "5. Per-part metrics", "centroid offset (px -> mm)\nIoU expected vs real mask\nellipse axes (washer diameter\n-> M8 vs M10)\nhex orientation angle\napparent scale / height", "#fdf0d9")
+box(4.3, 2.3, 3.4, 2.2, "6. Uncertainty budget", "pose reprojection error,\nsegmentation boundary error,\nlens distortion, scale error\n-> per-metric error bar\n(measured, not guessed)", "#fdf0d9")
+box(8.2, 2.3, 3.2, 2.2, "7. Rule engine", "tolerance per part class\ndecision only if |dev| exceeds\ntolerance + uncertainty:\nOK / Misplaced / Wrong size /\nMissing / Uncertain", "#fdf0d9")
+box(11.9, 2.3, 2.9, 2.2, "8. Report / UI", "overlay with arrows,\ntable in mm, pass/fail,\nJSON for MES / QA,\nreview queue for\n'Uncertain'", "#fdf0d9")
+box(2.0, 0.2, 11.0, 1.5, "9. Feedback loop", "reviewer verdicts on 'Uncertain' cases -> recalibrate thresholds,\nfine-tune the segmenter on real defects, add synthetic defects (shifted / wrong-size\nparts rendered from CAD) for training and regression tests", "#ececf3")
+for a in [(2.7,6.35,3.2,6.35),(5.9,6.35,6.4,6.35),(9.0,6.35,9.5,6.35),(12.1,6.35,12.4,6.35)]: arr(*a)
+arr(10.8, 5.3, 6.0, 4.5); arr(7.7, 5.3, 2.0, 4.5); arr(13.6, 5.3, 13.4, 4.5)
+for a in [(3.8,3.4,4.3,3.4),(7.7,3.4,8.2,3.4),(11.4,3.4,11.9,3.4)]: arr(*a)
+arr(13.3, 2.3, 12.5, 1.7)
+plt.savefig("docs/problem2_architecture.png", dpi=130, bbox_inches="tight", facecolor="white")

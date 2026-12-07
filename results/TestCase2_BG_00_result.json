@@ -1,0 +1,452 @@
+{
+  "tag": "TestCase2_BG_00",
+  "box_id": 32,
+  "surface_ids": [
+    2,
+    32
+  ],
+  "real_image": "BG_00.png",
+  "global_shift_px": [
+    -1,
+    11
+  ],
+  "parts": [
+    {
+      "id": 1,
+      "name": "Side cover 2",
+      "short": "Side cover 2",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 2,
+      "name": "Side cover-1",
+      "short": "Side cover-1",
+      "raw_px": 543870,
+      "clean_px": 543870,
+      "is_box": false,
+      "status": "PRESENT",
+      "score": 0.973,
+      "zone": "large surface",
+      "outline_coverage": 0.953,
+      "min_sector_coverage": 0.869,
+      "edge_z": 6.58,
+      "texture_ratio": null,
+      "residual_offset_px": [
+        -6,
+        -2
+      ],
+      "null": "background",
+      "reason": "outline edge-backed 95% of its length, z=6.6, texture x0.0"
+    },
+    {
+      "id": 3,
+      "name": "Large_washer-2",
+      "short": "Large_washer-2",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 4,
+      "name": "Large_washer-3",
+      "short": "Large_washer-3",
+      "raw_px": 40,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 5,
+      "name": "Large_washer-4",
+      "short": "Large_washer-4",
+      "raw_px": 37,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 6,
+      "name": "Large_washer-5",
+      "short": "Large_washer-5",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 7,
+      "name": "Large_washer-1",
+      "short": "Large_washer-1",
+      "raw_px": 58,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 8,
+      "name": "Small_Washer_2",
+      "short": "Small_Washer_2",
+      "raw_px": 1513,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 9,
+      "name": "Small_Washer_1",
+      "short": "Small_Washer_1",
+      "raw_px": 1000,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 10,
+      "name": "Nuts_M10_5",
+      "short": "Nuts_M10_5",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 11,
+      "name": "Nuts_M10_4",
+      "short": "Nuts_M10_4",
+      "raw_px": 24,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 12,
+      "name": "Nuts_M10_3",
+      "short": "Nuts_M10_3",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 13,
+      "name": "Nuts_M10_2",
+      "short": "Nuts_M10_2",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 14,
+      "name": "Nuts_M10_1",
+      "short": "Nuts_M10_1",
+      "raw_px": 60,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 15,
+      "name": "Bolts_M10_5",
+      "short": "Bolts_M10_5",
+      "raw_px": 4292,
+      "clean_px": 4079,
+      "is_box": false,
+      "status": "PRESENT",
+      "score": 0.996,
+      "zone": "left edge",
+      "outline_coverage": 0.997,
+      "min_sector_coverage": 0.987,
+      "edge_z": 8.5,
+      "texture_ratio": 3.2,
+      "residual_offset_px": [
+        16,
+        -4
+      ],
+      "null": "box_paint",
+      "reason": "outline edge-backed 100% of its length, z=8.5, texture x3.2"
+    },
+    {
+      "id": 16,
+      "name": "Bolts_M10_4",
+      "short": "Bolts_M10_4",
+      "raw_px": 1746,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 17,
+      "name": "Bolts_M10_3",
+      "short": "Bolts_M10_3",
+      "raw_px": 787,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 18,
+      "name": "Bolts_M10_2",
+      "short": "Bolts_M10_2",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 19,
+      "name": "Bolts_M10_1",
+      "short": "Bolts_M10_1",
+      "raw_px": 4752,
+      "clean_px": 4715,
+      "is_box": false,
+      "status": "PRESENT",
+      "score": 0.976,
+      "zone": "inner wall",
+      "outline_coverage": 0.883,
+      "min_sector_coverage": 0.577,
+      "edge_z": 7.43,
+      "texture_ratio": 2.89,
+      "residual_offset_px": [
+        -4,
+        -6
+      ],
+      "null": "box_paint",
+      "reason": "outline edge-backed 88% of its length, z=7.4, texture x2.9"
+    },
+    {
+      "id": 20,
+      "name": "Nuts_M8_6",
+      "short": "Nuts_M8_6",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 21,
+      "name": "Nuts_M8_5",
+      "short": "Nuts_M8_5",
+      "raw_px": 66,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 22,
+      "name": "Nuts_M8_4",
+      "short": "Nuts_M8_4",
+      "raw_px": 122,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 23,
+      "name": "Nuts_M8_3",
+      "short": "Nuts_M8_3",
+      "raw_px": 129,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 24,
+      "name": "Nuts_M8_2",
+      "short": "Nuts_M8_2",
+      "raw_px": 2267,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 25,
+      "name": "Nuts_M8_1",
+      "short": "Nuts_M8_1",
+      "raw_px": 30,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "only stray anti-aliasing pixels in the CAD mask - occluded / sub-pixel in this view"
+    },
+    {
+      "id": 26,
+      "name": "Bolts_M8_6",
+      "short": "Bolts_M8_6",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 27,
+      "name": "Bolts_M8_5",
+      "short": "Bolts_M8_5",
+      "raw_px": 0,
+      "clean_px": 0,
+      "status": "NOT_VERIFIABLE",
+      "score": null,
+      "zone": "-",
+      "reason": "0 pixels in the CAD mask - not rendered from this camera view (hidden)"
+    },
+    {
+      "id": 28,
+      "name": "Bolts_M8_4",
+      "short": "Bolts_M8_4",
+      "raw_px": 11937,
+      "clean_px": 11900,
+      "is_box": false,
+      "status": "PRESENT",
+      "score": 1.0,
+      "zone": "bottom-left",
+      "outline_coverage": 0.998,
+      "min_sector_coverage": 0.985,
+      "edge_z": 12.81,
+      "texture_ratio": 5.02,
+      "residual_offset_px": [
+        6,
+        0
+      ],
+      "null": "box_paint",
+      "reason": "outline edge-backed 100% of its length, z=12.8, texture x5.0"
+    },
+    {
+      "id": 29,
+      "name": "Bolts_M8_3",
+      "short": "Bolts_M8_3",
+      "raw_px": 11617,
+      "clean_px": 11580,
+      "is_box": false,
+      "status": "PRESENT",
+      "score": 1.0,
+      "zone": "bottom-right",
+      "outline_coverage": 0.996,
+      "min_sector_coverage": 0.984,
+      "edge_z": 13.64,
+      "texture_ratio": 3.96,
+      "residual_offset_px": [
+        -4,
+        -2
+      ],
+      "null": "box_paint",
+      "reason": "outline edge-backed 100% of its length, z=13.6, texture x4.0"
+    },
+    {
+      "id": 30,
+      "name": "Bolts_M8_2",
+      "short": "Bolts_M8_2",
+      "raw_px": 12172,
+      "clean_px": 12172,
+      "is_box": false,
+      "status": "ABSENT",
+      "score": 0.003,
+      "zone": "top-left",
+      "outline_coverage": 0.648,
+      "min_sector_coverage": 0.03,
+      "edge_z": 5.42,
+      "texture_ratio": 4.84,
+      "residual_offset_px": [
+        10,
+        -18
+      ],
+      "null": "box_paint",
+      "reason": "CAD outline only 65% edge-backed (need >=~79%), z=5.4, texture x4.84 -> outline coverage fails"
+    },
+    {
+      "id": 31,
+      "name": "Bolts_M8_1",
+      "short": "Bolts_M8_1",
+      "raw_px": 12333,
+      "clean_px": 12333,
+      "is_box": false,
+      "status": "ABSENT",
+      "score": 0.063,
+      "zone": "top-right",
+      "outline_coverage": 0.723,
+      "min_sector_coverage": 0.262,
+      "edge_z": 5.28,
+      "texture_ratio": 4.47,
+      "residual_offset_px": [
+        20,
+        -2
+      ],
+      "null": "box_paint",
+      "reason": "CAD outline only 72% edge-backed (need >=~79%), z=5.3, texture x4.47 -> outline coverage fails"
+    },
+    {
+      "id": 32,
+      "name": "Box",
+      "short": "Box",
+      "raw_px": 1683406,
+      "clean_px": 1683406,
+      "is_box": true,
+      "status": "PRESENT",
+      "score": 0.952,
+      "zone": "large surface",
+      "outline_coverage": 0.924,
+      "min_sector_coverage": 0.683,
+      "edge_z": 5.99,
+      "texture_ratio": null,
+      "residual_offset_px": [
+        -6,
+        -2
+      ],
+      "null": "background",
+      "reason": "outline edge-backed 92% of its length, z=6.0, texture x0.0"
+    }
+  ],
+  "counts": {
+    "present": 6,
+    "absent": 2,
+    "not_verifiable": 24
+  }
+}

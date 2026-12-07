@@ -1,0 +1,43 @@
+[
+  {
+    "tag": "BG_00",
+    "expected": [],
+    "got": []
+  },
+  {
+    "tag": "TestImage",
+    "expected": [
+      10,
+      24
+    ],
+    "got": [
+      10,
+      24
+    ]
+  },
+  {
+    "tag": "TestImage2",
+    "expected": [],
+    "got": []
+  },
+  {
+    "tag": "TestImage3",
+    "expected": [
+      25
+    ],
+    "got": [
+      25
+    ]
+  },
+  {
+    "tag": "TestCase2_BG_00",
+    "expected": [
+      30,
+      31
+    ],
+    "got": [
+      30,
+      31
+    ]
+  }
+]
